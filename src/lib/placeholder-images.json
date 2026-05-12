@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "recycled-tote",
+      "description": "Eco-friendly tote bag made from recycled plastic bottles",
+      "imageUrl": "https://images.unsplash.com/photo-1625236585783-373ff56ddd57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZWN5Y2xlZCUyMHRvdGV8ZW58MHx8fHwxNzcxMDQ4NTc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "recycled tote"
+    },
+    {
+      "id": "recycled-notebook",
+      "description": "Handmade notebook from recycled paper with a bamboo cover",
+      "imageUrl": "https://images.unsplash.com/photo-1599081786478-0b4922ea39ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWN5Y2xlZCUyMG5vdGVib29rfGVufDB8fHx8MTc3MTA0ODU3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "recycled notebook"
+    },
+    {
+      "id": "recycled-lamp",
+      "description": "Unique desk lamp made from upcycled metal parts",
+      "imageUrl": "https://images.unsplash.com/photo-1696711531548-904ecc18d2df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx1cGN5Y2xlZCUyMGxhbXB8ZW58MHx8fHwxNzcxMDQ4NTgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "upcycled lamp"
+    },
+    {
+      "id": "compost-bin",
+      "description": "Compact indoor compost bin made from recycled materials",
+      "imageUrl": "https://images.unsplash.com/photo-1716903282677-3a1b5c936b41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb21wb3N0JTIwYmlufGVufDB8fHx8MTc3MTA0ODU3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "compost bin"
+    },
+    {
+      "id": "hero-bg",
+      "description": "Lush green forest representing sustainability",
+      "imageUrl": "https://images.unsplash.com/photo-1590273466070-40c466b4432d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmVlbiUyMGZvcmVzdHxlbnwwfHx8fDE3NzEwNDg1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green forest"
+    },
+    {
+      "id": "recycling-center",
+      "description": "Modern clean recycling facility",
+      "imageUrl": "https://images.unsplash.com/photo-1756364694508-cb2f52a80e27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWN5Y2xpbmclMjBmYWNpbGl0eXxlbnwwfHx8fDE3NzEwNDg1Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "recycling facility"
+    }
+  ]
+}
